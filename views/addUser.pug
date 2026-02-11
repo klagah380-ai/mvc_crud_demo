@@ -1,0 +1,14 @@
+doctype html
+html
+  head
+    title Add User
+  body
+    h1 Add New User
+    form(action="/add", method="POST")
+      label Name:
+      input(type="text", name="name")
+      br
+      label Email:
+      input(type="email", name="email")
+      br
+      button(type="submit") Add User

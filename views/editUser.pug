@@ -1,0 +1,14 @@
+doctype html
+html
+  head
+    title Edit User
+  body
+    h1 Edit User
+    form(action=`/edit/${user.id}`, method="POST")
+      label Name:
+      input(type="text", name="name", value=user.name)
+      br
+      label Email:
+      input(type="email", name="email", value=user.email)
+      br
+      button(type="submit") Update User
